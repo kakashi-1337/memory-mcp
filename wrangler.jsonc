@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "memory-graph-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "memory-graph-db",
+      "database_id": "PALITAN_NG_ACTUAL_D1_DATABASE_ID"
+    }
+  ]
+}
